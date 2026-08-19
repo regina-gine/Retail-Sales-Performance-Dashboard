@@ -1,0 +1,16 @@
+NOTICE
+
+Retail Sales Performance Dashboard
+
+This project was created for portfolio and demonstration purposes only.
+
+All data used in this project is synthetic and does not represent actual
+customers, transactions, companies, or business operations.
+
+The dashboard, data model, calculations, visualizations, and supporting
+materials were created as part of a personal portfolio project.
+
+Screenshots and documentation may not be reproduced, redistributed,
+or used commercially without permission.
+
+© 2026 Regina Grace. All rights reserved.

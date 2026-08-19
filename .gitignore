@@ -1,0 +1,26 @@
+# Power BI temporary / backup files
+*.tmp
+*.temp
+*.bak
+*.pbit.lock
+~$*
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary folders
+temp/
+tmp/
